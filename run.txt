@@ -1,0 +1,11 @@
+@echo off
+
+cd /d "%~dp0"
+
+"C:\WinPython\python\python.exe" main.py >> execution.log 2>&1
+
+set "RESULT=%ERRORLEVEL%"
+
+echo ExitCode: %RESULT% >> execution.log
+
+exit /b %RESULT%
